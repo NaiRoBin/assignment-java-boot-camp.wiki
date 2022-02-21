@@ -4,6 +4,12 @@
 
 ## Restful API List
 
-| Method | Url            |Description      |Sample Valid Request Body|Sample Valid Response Body|
-|:------ |:---------------|:----------------|:----------------|:-----------------------|
-|Get     |/api/auth/signup|Sign up          |JSON             |JSON                    |
+| Method | Url               |Description       |Sample Valid Request Body|Sample Valid Response Body|
+|:------ |:------------------  |:---------------------------------- |:----------------|:-----------------------|
+|Get     |/api/product/search  |Search Product                      |JSON             |JSON                    |
+|Get     |/api/product/detail  |Get Detail Product                  |JSON             |JSON                    |
+|Post    |/api/basket/add      |Add Product to baskket              |JSON             |JSON                    |
+|Post    |/api/basket/delete   |Delete Product from baskket         |JSON             |JSON                    |
+|Post    |/api/basket/checkout |Checkout basket                     |JSON             |JSON                    |
+|Get     |/api/order/summary   |Checkout basket                     |JSON             |JSON                    |
+    
