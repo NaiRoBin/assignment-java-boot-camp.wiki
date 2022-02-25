@@ -10,8 +10,9 @@
 |Get     |/api/user/{name}     |Find User By Name Json              |JSON             |JSON                    |
 |Get     |/api/product/{name}  |Find Product By Name                |JSON             |JSON                    |
 |Get     |/api/product         |Find All Product                    |JSON             |JSON                    |
+|Post    |/api/basket/{userid} |Find basket from userid             |JSON             |JSON                    |
 |Post    |/api/basket/add      |Add Product to basket               |JSON             |JSON                    |
-|Post    |/api/basket/delete   |Delete Product from baskket         |JSON             |JSON                    |
-|Post    |/api/basket/checkout |Checkout basket                     |JSON             |JSON                    |
-|Get     |/api/order/summary   |Checkout basket                     |JSON             |JSON                    |
+|Post    |/api/basket/delete/{productid}   |Delete Product from basket          |JSON             |JSON                    |
+|Post    |/api/basket/checkout/{id}|Checkout basket                     |JSON             |JSON                    |
+|Get     |/api/order/{orderid}  |Get Summary Order                     |JSON             |JSON                    |
     
